@@ -30,12 +30,14 @@ Full explanation: [CS2 case odds](https://www.unboxedcases.com/cases/odds).
 | --- | --- |
 | [`data/odds.json`](data/odds.json) | The odds table above as JSON, with weights and 1-in-N figures. |
 | [`data/cases.json`](data/cases.json) | All 42 weapon cases: release year, whether the case still drops, and every skin in it by rarity. |
-| [`data/case-ev/2026-12-12.json`](data/case-ev/2026-12-12.json) | Expected value of every case on that day: open cost, average value back, return, chance of profit. |
+| [`data/case-ev/`](data/case-ev) | One file per day from December 12, 2026: the expected value of every case that day (open cost, average value back, return, chance of profit). Added every night. |
+| [`data/case-ev-history/`](data/case-ev-history) | Daily values for every case since August 25, 2026, one file per month. |
+| [`data/case-ev-history.csv`](data/case-ev-history.csv) | The same history as one flat table: date, case, open cost, expected value, return, chance of profit. |
 | [`data/unboxing-study-2026-08.json`](data/unboxing-study-2026-08.json) | Per-case results of 10,000,000 simulated opens, seeded and reproducible. Write-up: [the study](https://www.unboxedcases.com/research/10-million-unboxings). |
 
 ## Live data
 
-The files here are snapshots. The live numbers move with the market and are free to fetch, with no key.
+A scheduled job adds the day's values here every morning, around 05:20 UTC. The live numbers move with the market and are free to fetch, with no key.
 
 | Endpoint | What it returns |
 | --- | --- |
