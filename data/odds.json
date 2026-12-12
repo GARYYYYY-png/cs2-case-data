@@ -1,0 +1,46 @@
+{
+    "license": "CC-BY-4.0",
+    "attribution": "unboxedcases.com \u2014 docs at https://www.unboxedcases.com/data",
+    "source": "Valve's disclosed per-tier odds (Perfect World disclosure), identical across every official weapon case",
+    "tiers": [
+        {
+            "tier": "Mil-Spec",
+            "grade": "Blue",
+            "pct": 79.92,
+            "oneIn": 1.25,
+            "weight": 625
+        },
+        {
+            "tier": "Restricted",
+            "grade": "Purple",
+            "pct": 15.98,
+            "oneIn": 6.26,
+            "weight": 125
+        },
+        {
+            "tier": "Classified",
+            "grade": "Pink",
+            "pct": 3.2,
+            "oneIn": 31.25,
+            "weight": 25
+        },
+        {
+            "tier": "Covert",
+            "grade": "Red",
+            "pct": 0.64,
+            "oneIn": 156.25,
+            "weight": 5
+        },
+        {
+            "tier": "Rare special",
+            "grade": "Gold",
+            "pct": 0.26,
+            "oneIn": 384.62,
+            "weight": 2
+        }
+    ],
+    "weightTotal": 782,
+    "statTrakShare": 0.1,
+    "published": "2017-09-11",
+    "reference": "https://www.unboxedcases.com/cases/odds"
+}
