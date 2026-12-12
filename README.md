@@ -32,6 +32,7 @@ Full explanation: [CS2 case odds](https://www.unboxedcases.com/cases/odds).
 | [`data/cases.json`](data/cases.json) | All 42 weapon cases: release year, whether the case still drops, and every skin in it by rarity. |
 | [`data/case-ev/`](data/case-ev) | One file per day from December 12, 2026: the expected value of every case that day (open cost, average value back, return, chance of profit). Added every night. |
 | [`data/case-ev-history/`](data/case-ev-history) | Daily values for every case since August 25, 2026, one file per month. |
+| [`data/state-of-cs2-cases/`](data/state-of-cs2-cases) | The monthly [State of CS2 cases](https://www.unboxedcases.com/research/state-of-cs2-cases) report as JSON, one file per month from November 2026: every case's return and price at the start and end of the month, the UBX-100 skin index and the biggest skin moves. |
 | [`data/case-ev-history.csv`](data/case-ev-history.csv) | The same history as one flat table: date, case, open cost, expected value, return, chance of profit. |
 | [`data/unboxing-study-2026-08.json`](data/unboxing-study-2026-08.json) | Per-case results of 10,000,000 simulated opens, seeded and reproducible. Write-up: [the study](https://www.unboxedcases.com/research/10-million-unboxings). |
 
@@ -65,6 +66,10 @@ Details: [Data & API](https://www.unboxedcases.com/data).
 ```
 
 Swap `chroma-2-case` for any `slug` in `data/cases.json`.
+
+## Corrections
+
+**December 13, 2026.** Values for the 12 cases with Doppler knives (Chroma 1 to 3, Gamma 1 and 2, Spectrum 1 and 2, Prisma 1 and 2, Operation Riptide, Dreams & Nightmares and Fever) were too high. Rare Doppler phases like Ruby, Sapphire and Emerald were counted as extra knives in the case instead of versions of the one Doppler, which roughly doubled what those cases seemed to return. Every day back to August 25, 2026 was recalculated from the recorded skin prices. Other cases did not change. Details: [unboxedcases.com/data](https://www.unboxedcases.com/data#corrections).
 
 ## Credit and corrections
 

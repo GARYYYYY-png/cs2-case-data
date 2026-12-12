@@ -21,11 +21,13 @@ if (!ev?.asOf || !Array.isArray(ev?.rows)) throw new Error("case-ev: unexpected 
 await mkdir("data/case-ev", { recursive: true });
 await writeFile(join("data/case-ev", `${ev.asOf}.json`), pretty(ev));
 
-// 2. Daily history, one file per month. Refresh this month and last month.
+// 2. Daily history, one file per month, every month since we started recording
+// (corrections on the site reach the old months here too).
 await mkdir("data/case-ev-history", { recursive: true });
 const now = new Date();
-const prev = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - 1, 1));
-for (const m of [month(prev), month(now)]) {
+const allMonths = [];
+for (let d = new Date(Date.UTC(2026, 7, 1)); d <= now; d = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 1))) allMonths.push(month(d));
+for (const m of allMonths) {
   try {
     const h = await getJson(`/case-economics-history/${m}.json`);
     if (h?.days && Object.keys(h.days).length > 0) await writeFile(join("data/case-ev-history", `${m}.json`), pretty(h));
@@ -34,7 +36,19 @@ for (const m of [month(prev), month(now)]) {
   }
 }
 
-// 3. Flat CSV of every day and case.
+// 3. The monthly "State of CS2 cases" report, one file per published month.
+try {
+  const { months } = await getJson("/api/public/state-of-cs2-cases");
+  await mkdir("data/state-of-cs2-cases", { recursive: true });
+  for (const m of months ?? []) {
+    const { report } = await getJson(`/api/public/state-of-cs2-cases?month=${m}`);
+    await writeFile(join("data/state-of-cs2-cases", `${m}.json`), pretty(report));
+  }
+} catch (e) {
+  console.warn(String(e));
+}
+
+// 4. Flat CSV of every day and case.
 const rows = ["date,case,open_cost_usd,expected_value_usd,return_to_player,chance_of_profit"];
 const files = (await readdir("data/case-ev-history")).filter((f) => f.endsWith(".json")).sort();
 for (const f of files) {
