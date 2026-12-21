@@ -6670,6 +6670,357 @@
           "chanceOfProfit": 0.009
         }
       }
+    },
+    "2026-12-21": {
+      "methodologyVersion": "ubx-case-ev-v3",
+      "sourceAsOf": "2026-12-21",
+      "stats": {
+        "caseCount": 42,
+        "avgReturnToPlayer": 0.305466,
+        "medianReturnToPlayer": 0.304429,
+        "typicalOpenCost": 4.72,
+        "avgChanceOfProfit": 0.038854,
+        "bestSlug": "esports-2013-winter-case",
+        "worstSlug": "revolution-case"
+      },
+      "cases": {
+        "esports-2013-winter-case": {
+          "openCost": 11.03,
+          "expectedValue": 5.46,
+          "returnToPlayer": 0.494982,
+          "houseEdge": 0.505018,
+          "expectedLoss": 5.57,
+          "chanceOfProfit": 0.041
+        },
+        "csgo-weapon-case-2": {
+          "openCost": 17.24,
+          "expectedValue": 8.51,
+          "returnToPlayer": 0.493711,
+          "houseEdge": 0.506289,
+          "expectedLoss": 8.73,
+          "chanceOfProfit": 0.20084
+        },
+        "gamma-case": {
+          "openCost": 4.62,
+          "expectedValue": 1.88,
+          "returnToPlayer": 0.406853,
+          "houseEdge": 0.593147,
+          "expectedLoss": 2.74,
+          "chanceOfProfit": 0.041
+        },
+        "chroma-3-case": {
+          "openCost": 4.72,
+          "expectedValue": 1.89,
+          "returnToPlayer": 0.401385,
+          "houseEdge": 0.598615,
+          "expectedLoss": 2.83,
+          "chanceOfProfit": 0.041
+        },
+        "chroma-2-case": {
+          "openCost": 5.04,
+          "expectedValue": 2.01,
+          "returnToPlayer": 0.398866,
+          "houseEdge": 0.601134,
+          "expectedLoss": 3.03,
+          "chanceOfProfit": 0.041
+        },
+        "operation-breakout-weapon-case": {
+          "openCost": 8.07,
+          "expectedValue": 3.14,
+          "returnToPlayer": 0.388623,
+          "houseEdge": 0.611377,
+          "expectedLoss": 4.93,
+          "chanceOfProfit": 0.041
+        },
+        "chroma-case": {
+          "openCost": 5.76,
+          "expectedValue": 2.24,
+          "returnToPlayer": 0.388424,
+          "houseEdge": 0.611576,
+          "expectedLoss": 3.52,
+          "chanceOfProfit": 0.041
+        },
+        "operation-vanguard-weapon-case": {
+          "openCost": 5.69,
+          "expectedValue": 2.2,
+          "returnToPlayer": 0.386782,
+          "houseEdge": 0.613218,
+          "expectedLoss": 3.49,
+          "chanceOfProfit": 0.08095
+        },
+        "gamma-2-case": {
+          "openCost": 4.56,
+          "expectedValue": 1.74,
+          "returnToPlayer": 0.381374,
+          "houseEdge": 0.618626,
+          "expectedLoss": 2.82,
+          "chanceOfProfit": 0.041
+        },
+        "csgo-weapon-case-3": {
+          "openCost": 11.8,
+          "expectedValue": 4.42,
+          "returnToPlayer": 0.374391,
+          "houseEdge": 0.625609,
+          "expectedLoss": 7.38,
+          "chanceOfProfit": 0.0186
+        },
+        "spectrum-case": {
+          "openCost": 4.94,
+          "expectedValue": 1.83,
+          "returnToPlayer": 0.370327,
+          "houseEdge": 0.629673,
+          "expectedLoss": 3.11,
+          "chanceOfProfit": 0.041
+        },
+        "operation-phoenix-weapon-case": {
+          "openCost": 5,
+          "expectedValue": 1.85,
+          "returnToPlayer": 0.369051,
+          "houseEdge": 0.630949,
+          "expectedLoss": 3.15,
+          "chanceOfProfit": 0.041
+        },
+        "revolver-case": {
+          "openCost": 4.31,
+          "expectedValue": 1.55,
+          "returnToPlayer": 0.359802,
+          "houseEdge": 0.640198,
+          "expectedLoss": 2.76,
+          "chanceOfProfit": 0.041
+        },
+        "prisma-case": {
+          "openCost": 3.23,
+          "expectedValue": 1.14,
+          "returnToPlayer": 0.354459,
+          "houseEdge": 0.645541,
+          "expectedLoss": 2.09,
+          "chanceOfProfit": 0.041
+        },
+        "spectrum-2-case": {
+          "openCost": 4.52,
+          "expectedValue": 1.56,
+          "returnToPlayer": 0.345747,
+          "houseEdge": 0.654253,
+          "expectedLoss": 2.96,
+          "chanceOfProfit": 0.041
+        },
+        "prisma-2-case": {
+          "openCost": 3.24,
+          "expectedValue": 1.07,
+          "returnToPlayer": 0.330988,
+          "houseEdge": 0.669012,
+          "expectedLoss": 2.17,
+          "chanceOfProfit": 0.041
+        },
+        "operation-hydra-case": {
+          "openCost": 23.23,
+          "expectedValue": 7.51,
+          "returnToPlayer": 0.323445,
+          "houseEdge": 0.676555,
+          "expectedLoss": 15.72,
+          "chanceOfProfit": 0.041
+        },
+        "esports-2014-summer-case": {
+          "openCost": 11.4,
+          "expectedValue": 3.58,
+          "returnToPlayer": 0.314037,
+          "houseEdge": 0.685963,
+          "expectedLoss": 7.82,
+          "chanceOfProfit": 0.025
+        },
+        "csgo-weapon-case": {
+          "openCost": 76.01,
+          "expectedValue": 23.21,
+          "returnToPlayer": 0.305384,
+          "houseEdge": 0.694616,
+          "expectedLoss": 52.8,
+          "chanceOfProfit": 0.04052
+        },
+        "winter-offensive-weapon-case": {
+          "openCost": 10.83,
+          "expectedValue": 3.3,
+          "returnToPlayer": 0.304608,
+          "houseEdge": 0.695392,
+          "expectedLoss": 7.53,
+          "chanceOfProfit": 0.041
+        },
+        "operation-wildfire-case": {
+          "openCost": 4.38,
+          "expectedValue": 1.33,
+          "returnToPlayer": 0.304429,
+          "houseEdge": 0.695571,
+          "expectedLoss": 3.05,
+          "chanceOfProfit": 0.041
+        },
+        "dreams-and-nightmares-case": {
+          "openCost": 3.11,
+          "expectedValue": 0.94,
+          "returnToPlayer": 0.301393,
+          "houseEdge": 0.698607,
+          "expectedLoss": 2.17,
+          "chanceOfProfit": 0.041
+        },
+        "falchion-case": {
+          "openCost": 3.45,
+          "expectedValue": 1,
+          "returnToPlayer": 0.29002,
+          "houseEdge": 0.70998,
+          "expectedLoss": 2.45,
+          "chanceOfProfit": 0.019667
+        },
+        "horizon-case": {
+          "openCost": 3.49,
+          "expectedValue": 1,
+          "returnToPlayer": 0.28629,
+          "houseEdge": 0.71371,
+          "expectedLoss": 2.49,
+          "chanceOfProfit": 0.030333
+        },
+        "glove-case": {
+          "openCost": 10.62,
+          "expectedValue": 2.95,
+          "returnToPlayer": 0.277662,
+          "houseEdge": 0.722338,
+          "expectedLoss": 7.67,
+          "chanceOfProfit": 0.041
+        },
+        "huntsman-weapon-case": {
+          "openCost": 8.73,
+          "expectedValue": 2.39,
+          "returnToPlayer": 0.274039,
+          "houseEdge": 0.725961,
+          "expectedLoss": 6.34,
+          "chanceOfProfit": 0.041
+        },
+        "shadow-case": {
+          "openCost": 3.6,
+          "expectedValue": 0.98,
+          "returnToPlayer": 0.271858,
+          "houseEdge": 0.728142,
+          "expectedLoss": 2.62,
+          "chanceOfProfit": 0.041
+        },
+        "operation-broken-fang-case": {
+          "openCost": 6.49,
+          "expectedValue": 1.75,
+          "returnToPlayer": 0.269919,
+          "houseEdge": 0.730081,
+          "expectedLoss": 4.74,
+          "chanceOfProfit": 0.041
+        },
+        "shattered-web-case": {
+          "openCost": 5.4,
+          "expectedValue": 1.45,
+          "returnToPlayer": 0.268731,
+          "houseEdge": 0.731269,
+          "expectedLoss": 3.95,
+          "chanceOfProfit": 0.041
+        },
+        "danger-zone-case": {
+          "openCost": 3.16,
+          "expectedValue": 0.85,
+          "returnToPlayer": 0.268231,
+          "houseEdge": 0.731769,
+          "expectedLoss": 2.31,
+          "chanceOfProfit": 0.019667
+        },
+        "cs20-case": {
+          "openCost": 3.01,
+          "expectedValue": 0.79,
+          "returnToPlayer": 0.261396,
+          "houseEdge": 0.738604,
+          "expectedLoss": 2.22,
+          "chanceOfProfit": 0.019667
+        },
+        "snakebite-case": {
+          "openCost": 2.8,
+          "expectedValue": 0.69,
+          "returnToPlayer": 0.246743,
+          "houseEdge": 0.753257,
+          "expectedLoss": 2.11,
+          "chanceOfProfit": 0.04096
+        },
+        "operation-riptide-case": {
+          "openCost": 8.21,
+          "expectedValue": 1.99,
+          "returnToPlayer": 0.241798,
+          "houseEdge": 0.758202,
+          "expectedLoss": 6.22,
+          "chanceOfProfit": 0.041
+        },
+        "fever-case": {
+          "openCost": 3.05,
+          "expectedValue": 0.71,
+          "returnToPlayer": 0.231959,
+          "houseEdge": 0.768041,
+          "expectedLoss": 2.34,
+          "chanceOfProfit": 0.041
+        },
+        "operation-bravo-case": {
+          "openCost": 43.87,
+          "expectedValue": 10.15,
+          "returnToPlayer": 0.231471,
+          "houseEdge": 0.768529,
+          "expectedLoss": 33.72,
+          "chanceOfProfit": 0.04072
+        },
+        "gallery-case": {
+          "openCost": 2.93,
+          "expectedValue": 0.65,
+          "returnToPlayer": 0.22131,
+          "houseEdge": 0.77869,
+          "expectedLoss": 2.28,
+          "chanceOfProfit": 0.019667
+        },
+        "esports-2013-case": {
+          "openCost": 36.63,
+          "expectedValue": 7.57,
+          "returnToPlayer": 0.206585,
+          "houseEdge": 0.793415,
+          "expectedLoss": 29.06,
+          "chanceOfProfit": 0.02496
+        },
+        "fracture-case": {
+          "openCost": 2.82,
+          "expectedValue": 0.55,
+          "returnToPlayer": 0.195658,
+          "houseEdge": 0.804342,
+          "expectedLoss": 2.27,
+          "chanceOfProfit": 0.009
+        },
+        "clutch-case": {
+          "openCost": 2.82,
+          "expectedValue": 0.53,
+          "returnToPlayer": 0.187213,
+          "houseEdge": 0.812787,
+          "expectedLoss": 2.29,
+          "chanceOfProfit": 0.009
+        },
+        "recoil-case": {
+          "openCost": 2.76,
+          "expectedValue": 0.5,
+          "returnToPlayer": 0.179831,
+          "houseEdge": 0.820169,
+          "expectedLoss": 2.26,
+          "chanceOfProfit": 0.019667
+        },
+        "kilowatt-case": {
+          "openCost": 2.65,
+          "expectedValue": 0.43,
+          "returnToPlayer": 0.161304,
+          "houseEdge": 0.838696,
+          "expectedLoss": 2.22,
+          "chanceOfProfit": 0.019667
+        },
+        "revolution-case": {
+          "openCost": 2.7,
+          "expectedValue": 0.43,
+          "returnToPlayer": 0.158483,
+          "houseEdge": 0.841517,
+          "expectedLoss": 2.27,
+          "chanceOfProfit": 0.009
+        }
+      }
     }
   }
 }
