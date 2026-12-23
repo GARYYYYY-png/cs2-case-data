@@ -1,0 +1,894 @@
+{
+  "license": "CC-BY-4.0",
+  "attribution": "unboxedcases.com — docs at https://www.unboxedcases.com/data",
+  "asOf": "2026-12-23",
+  "stats": {
+    "caseCount": 42,
+    "avgReturnToPlayer": 0.3063614304964636,
+    "medianReturnToPlayer": 0.29986428637842866,
+    "best": {
+      "slug": "csgo-weapon-case-2",
+      "name": "CS:GO Weapon Case 2",
+      "specialLabel": "The original classic knives",
+      "releasedYear": 2013,
+      "activeDrop": false,
+      "openCost": 16.25,
+      "expectedValue": 8.6067602,
+      "returnToPlayer": 0.5296467815384616,
+      "houseEdge": 0.47035321846153844,
+      "expectedLoss": 7.6432398,
+      "chanceOfProfit": 0.2008400000000008,
+      "tierCounts": [
+        5,
+        4,
+        2,
+        1,
+        65
+      ]
+    },
+    "worst": {
+      "slug": "revolution-case",
+      "name": "Revolution Case",
+      "specialLabel": "★ Rare special item",
+      "releasedYear": 2023,
+      "activeDrop": true,
+      "openCost": 2.7,
+      "expectedValue": 0.4367468309523809,
+      "returnToPlayer": 0.16175808553791887,
+      "houseEdge": 0.8382419144620812,
+      "expectedLoss": 2.263253169047619,
+      "chanceOfProfit": 0.009000000000000005,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        24
+      ]
+    },
+    "typicalOpenCost": 4.79,
+    "avgChanceOfProfit": 0.040756746031746026
+  },
+  "rows": [
+    {
+      "slug": "csgo-weapon-case-2",
+      "name": "CS:GO Weapon Case 2",
+      "specialLabel": "The original classic knives",
+      "releasedYear": 2013,
+      "activeDrop": false,
+      "openCost": 16.25,
+      "expectedValue": 8.6067602,
+      "returnToPlayer": 0.5296467815384616,
+      "houseEdge": 0.47035321846153844,
+      "expectedLoss": 7.6432398,
+      "chanceOfProfit": 0.2008400000000008,
+      "tierCounts": [
+        5,
+        4,
+        2,
+        1,
+        65
+      ]
+    },
+    {
+      "slug": "esports-2013-winter-case",
+      "name": "eSports 2013 Winter Case",
+      "specialLabel": "★ Rare special item",
+      "releasedYear": 2013,
+      "activeDrop": false,
+      "openCost": 11.1,
+      "expectedValue": 5.592362266666666,
+      "returnToPlayer": 0.5038164204204204,
+      "houseEdge": 0.4961835795795796,
+      "expectedLoss": 5.5076377333333335,
+      "chanceOfProfit": 0.12089999999999991,
+      "tierCounts": [
+        6,
+        2,
+        3,
+        1,
+        65
+      ]
+    },
+    {
+      "slug": "gamma-case",
+      "name": "Gamma Case",
+      "specialLabel": "Classic knives in Gamma finishes",
+      "releasedYear": 2016,
+      "activeDrop": false,
+      "openCost": 4.65,
+      "expectedValue": 1.8938585428571428,
+      "returnToPlayer": 0.40728140706605226,
+      "houseEdge": 0.5927185929339478,
+      "expectedLoss": 2.7561414571428573,
+      "chanceOfProfit": 0.04099999999999997,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        30
+      ]
+    },
+    {
+      "slug": "chroma-2-case",
+      "name": "Chroma 2 Case",
+      "specialLabel": "Classic knives in Chroma finishes",
+      "releasedYear": 2015,
+      "activeDrop": false,
+      "openCost": 5.0600000000000005,
+      "expectedValue": 2.0268360666666667,
+      "returnToPlayer": 0.400560487483531,
+      "houseEdge": 0.599439512516469,
+      "expectedLoss": 3.033163933333333,
+      "chanceOfProfit": 0.04099999999999997,
+      "tierCounts": [
+        6,
+        4,
+        3,
+        2,
+        30
+      ]
+    },
+    {
+      "slug": "chroma-3-case",
+      "name": "Chroma 3 Case",
+      "specialLabel": "Classic knives in Chroma finishes",
+      "releasedYear": 2016,
+      "activeDrop": false,
+      "openCost": 4.79,
+      "expectedValue": 1.9092966857142861,
+      "returnToPlayer": 0.39860056069191774,
+      "houseEdge": 0.6013994393080823,
+      "expectedLoss": 2.8807033142857144,
+      "chanceOfProfit": 0.04099999999999997,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        30
+      ]
+    },
+    {
+      "slug": "operation-vanguard-weapon-case",
+      "name": "Operation Vanguard Weapon Case",
+      "specialLabel": "★ Rare special item",
+      "releasedYear": 2014,
+      "activeDrop": false,
+      "openCost": 5.69,
+      "expectedValue": 2.2604871333333336,
+      "returnToPlayer": 0.397273661394259,
+      "houseEdge": 0.602726338605741,
+      "expectedLoss": 3.4295128666666663,
+      "chanceOfProfit": 0.08094999999999988,
+      "tierCounts": [
+        5,
+        4,
+        3,
+        2,
+        65
+      ]
+    },
+    {
+      "slug": "chroma-case",
+      "name": "Chroma Case",
+      "specialLabel": "Classic knives in Chroma finishes",
+      "releasedYear": 2015,
+      "activeDrop": false,
+      "openCost": 5.8100000000000005,
+      "expectedValue": 2.2398383000000006,
+      "returnToPlayer": 0.38551433734939766,
+      "houseEdge": 0.6144856626506023,
+      "expectedLoss": 3.5701617,
+      "chanceOfProfit": 0.04099999999999997,
+      "tierCounts": [
+        5,
+        4,
+        3,
+        2,
+        30
+      ]
+    },
+    {
+      "slug": "operation-breakout-weapon-case",
+      "name": "Operation Breakout Weapon Case",
+      "specialLabel": "Butterfly Knife",
+      "releasedYear": 2014,
+      "activeDrop": false,
+      "openCost": 8.29,
+      "expectedValue": 3.1531737,
+      "returnToPlayer": 0.3803587092882991,
+      "houseEdge": 0.6196412907117008,
+      "expectedLoss": 5.1368263,
+      "chanceOfProfit": 0.04099999999999999,
+      "tierCounts": [
+        5,
+        4,
+        3,
+        2,
+        13
+      ]
+    },
+    {
+      "slug": "gamma-2-case",
+      "name": "Gamma 2 Case",
+      "specialLabel": "Classic knives in Gamma finishes",
+      "releasedYear": 2016,
+      "activeDrop": false,
+      "openCost": 4.630000000000001,
+      "expectedValue": 1.7511462190476192,
+      "returnToPlayer": 0.3782173259282115,
+      "houseEdge": 0.6217826740717884,
+      "expectedLoss": 2.878853780952381,
+      "chanceOfProfit": 0.04099999999999997,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        30
+      ]
+    },
+    {
+      "slug": "csgo-weapon-case-3",
+      "name": "CS:GO Weapon Case 3",
+      "specialLabel": "The original classic knives",
+      "releasedYear": 2014,
+      "activeDrop": false,
+      "openCost": 11.86,
+      "expectedValue": 4.401920900000003,
+      "returnToPlayer": 0.37115690556492437,
+      "houseEdge": 0.6288430944350756,
+      "expectedLoss": 7.458079099999997,
+      "chanceOfProfit": 0.018599999999999894,
+      "tierCounts": [
+        5,
+        4,
+        2,
+        1,
+        65
+      ]
+    },
+    {
+      "slug": "spectrum-case",
+      "name": "Spectrum Case",
+      "specialLabel": "Butterfly, Falchion, Bowie, Huntsman & Shadow Daggers",
+      "releasedYear": 2017,
+      "activeDrop": false,
+      "openCost": 4.94,
+      "expectedValue": 1.8290432476190468,
+      "returnToPlayer": 0.3702516695585115,
+      "houseEdge": 0.6297483304414885,
+      "expectedLoss": 3.110956752380953,
+      "chanceOfProfit": 0.04099999999999997,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        30
+      ]
+    },
+    {
+      "slug": "operation-phoenix-weapon-case",
+      "name": "Operation Phoenix Weapon Case",
+      "specialLabel": "★ Rare special item",
+      "releasedYear": 2014,
+      "activeDrop": false,
+      "openCost": 5.050000000000001,
+      "expectedValue": 1.8601714333333337,
+      "returnToPlayer": 0.36835077887788786,
+      "houseEdge": 0.6316492211221121,
+      "expectedLoss": 3.1898285666666664,
+      "chanceOfProfit": 0.0409999999999999,
+      "tierCounts": [
+        4,
+        4,
+        3,
+        2,
+        65
+      ]
+    },
+    {
+      "slug": "revolver-case",
+      "name": "Revolver Case",
+      "specialLabel": "★ Rare special item",
+      "releasedYear": 2015,
+      "activeDrop": false,
+      "openCost": 4.33,
+      "expectedValue": 1.5610182666666668,
+      "returnToPlayer": 0.3605123017705928,
+      "houseEdge": 0.6394876982294072,
+      "expectedLoss": 2.7689817333333333,
+      "chanceOfProfit": 0.0409999999999999,
+      "tierCounts": [
+        6,
+        6,
+        3,
+        2,
+        65
+      ]
+    },
+    {
+      "slug": "prisma-case",
+      "name": "Prisma Case",
+      "specialLabel": "Navaja, Stiletto, Talon & Ursus knives",
+      "releasedYear": 2019,
+      "activeDrop": false,
+      "openCost": 3.24,
+      "expectedValue": 1.1680028333333328,
+      "returnToPlayer": 0.3604947016460904,
+      "houseEdge": 0.6395052983539096,
+      "expectedLoss": 2.0719971666666672,
+      "chanceOfProfit": 0.04100000000000005,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        28
+      ]
+    },
+    {
+      "slug": "spectrum-2-case",
+      "name": "Spectrum 2 Case",
+      "specialLabel": "Butterfly, Falchion, Bowie, Huntsman & Shadow Daggers",
+      "releasedYear": 2017,
+      "activeDrop": false,
+      "openCost": 4.52,
+      "expectedValue": 1.579604752380952,
+      "returnToPlayer": 0.3494700779603876,
+      "houseEdge": 0.6505299220396124,
+      "expectedLoss": 2.9403952476190476,
+      "chanceOfProfit": 0.04099999999999997,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        30
+      ]
+    },
+    {
+      "slug": "prisma-2-case",
+      "name": "Prisma 2 Case",
+      "specialLabel": "Prisma-finish knives",
+      "releasedYear": 2020,
+      "activeDrop": false,
+      "openCost": 3.25,
+      "expectedValue": 1.0833582999999996,
+      "returnToPlayer": 0.33334101538461525,
+      "houseEdge": 0.6666589846153848,
+      "expectedLoss": 2.1666417000000004,
+      "chanceOfProfit": 0.04100000000000005,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        28
+      ]
+    },
+    {
+      "slug": "operation-hydra-case",
+      "name": "Operation Hydra Case",
+      "specialLabel": "Gloves",
+      "releasedYear": 2017,
+      "activeDrop": false,
+      "openCost": 23.299999999999997,
+      "expectedValue": 7.529567021428574,
+      "returnToPlayer": 0.3231573828939302,
+      "houseEdge": 0.6768426171060697,
+      "expectedLoss": 15.770432978571426,
+      "chanceOfProfit": 0.04100000000000005,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        24
+      ]
+    },
+    {
+      "slug": "esports-2014-summer-case",
+      "name": "eSports 2014 Summer Case",
+      "specialLabel": "★ Rare special item",
+      "releasedYear": 2014,
+      "activeDrop": false,
+      "openCost": 11.47,
+      "expectedValue": 3.579631200000003,
+      "returnToPlayer": 0.3120864167393202,
+      "houseEdge": 0.6879135832606798,
+      "expectedLoss": 7.8903687999999965,
+      "chanceOfProfit": 0.024999999999999897,
+      "tierCounts": [
+        6,
+        5,
+        4,
+        2,
+        65
+      ]
+    },
+    {
+      "slug": "winter-offensive-weapon-case",
+      "name": "Winter Offensive Weapon Case",
+      "specialLabel": "★ Rare special item",
+      "releasedYear": 2013,
+      "activeDrop": false,
+      "openCost": 10.83,
+      "expectedValue": 3.3570597666666684,
+      "returnToPlayer": 0.3099778177900894,
+      "houseEdge": 0.6900221822099106,
+      "expectedLoss": 7.472940233333332,
+      "chanceOfProfit": 0.0409999999999999,
+      "tierCounts": [
+        4,
+        4,
+        3,
+        2,
+        65
+      ]
+    },
+    {
+      "slug": "dreams-and-nightmares-case",
+      "name": "Dreams & Nightmares Case",
+      "specialLabel": "★ Rare special item",
+      "releasedYear": 2021,
+      "activeDrop": true,
+      "openCost": 3.14,
+      "expectedValue": 0.959308590476191,
+      "returnToPlayer": 0.30551228996057034,
+      "houseEdge": 0.6944877100394297,
+      "expectedLoss": 2.180691409523809,
+      "chanceOfProfit": 0.04099999999999997,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        30
+      ]
+    },
+    {
+      "slug": "csgo-weapon-case",
+      "name": "CS:GO Weapon Case",
+      "specialLabel": "The original classic knives",
+      "releasedYear": 2013,
+      "activeDrop": false,
+      "openCost": 78.86999999999999,
+      "expectedValue": 23.65029626666667,
+      "returnToPlayer": 0.29986428637842866,
+      "houseEdge": 0.7001357136215713,
+      "expectedLoss": 55.21970373333333,
+      "chanceOfProfit": 0.04051999999999992,
+      "tierCounts": [
+        3,
+        3,
+        2,
+        1,
+        65
+      ]
+    },
+    {
+      "slug": "operation-wildfire-case",
+      "name": "Operation Wildfire Case",
+      "specialLabel": "Bowie Knife",
+      "releasedYear": 2016,
+      "activeDrop": false,
+      "openCost": 4.5,
+      "expectedValue": 1.3116996,
+      "returnToPlayer": 0.2914888,
+      "houseEdge": 0.7085112,
+      "expectedLoss": 3.1883004,
+      "chanceOfProfit": 0.04099999999999999,
+      "tierCounts": [
+        6,
+        5,
+        3,
+        2,
+        13
+      ]
+    },
+    {
+      "slug": "falchion-case",
+      "name": "Falchion Case",
+      "specialLabel": "Falchion Knife",
+      "releasedYear": 2015,
+      "activeDrop": false,
+      "openCost": 3.45,
+      "expectedValue": 1.0035462666666666,
+      "returnToPlayer": 0.2908829758454106,
+      "houseEdge": 0.7091170241545894,
+      "expectedLoss": 2.4464537333333336,
+      "chanceOfProfit": 0.019666666666666652,
+      "tierCounts": [
+        6,
+        5,
+        3,
+        2,
+        13
+      ]
+    },
+    {
+      "slug": "horizon-case",
+      "name": "Horizon Case",
+      "specialLabel": "Navaja, Stiletto, Talon & Ursus knives",
+      "releasedYear": 2018,
+      "activeDrop": false,
+      "openCost": 3.5100000000000002,
+      "expectedValue": 1.0138733333333327,
+      "returnToPlayer": 0.288852801519468,
+      "houseEdge": 0.711147198480532,
+      "expectedLoss": 2.496126666666667,
+      "chanceOfProfit": 0.03033333333333341,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        52
+      ]
+    },
+    {
+      "slug": "shadow-case",
+      "name": "Shadow Case",
+      "specialLabel": "Shadow Daggers & classic knives",
+      "releasedYear": 2016,
+      "activeDrop": false,
+      "openCost": 3.6000000000000005,
+      "expectedValue": 0.9886019999999999,
+      "returnToPlayer": 0.27461166666666664,
+      "houseEdge": 0.7253883333333333,
+      "expectedLoss": 2.6113980000000003,
+      "chanceOfProfit": 0.04099999999999999,
+      "tierCounts": [
+        7,
+        4,
+        3,
+        2,
+        13
+      ]
+    },
+    {
+      "slug": "huntsman-weapon-case",
+      "name": "Huntsman Weapon Case",
+      "specialLabel": "Huntsman Knife",
+      "releasedYear": 2014,
+      "activeDrop": false,
+      "openCost": 8.68,
+      "expectedValue": 2.382334333333333,
+      "returnToPlayer": 0.2744624807987711,
+      "houseEdge": 0.7255375192012289,
+      "expectedLoss": 6.297665666666667,
+      "chanceOfProfit": 0.04099999999999999,
+      "tierCounts": [
+        6,
+        4,
+        3,
+        2,
+        13
+      ]
+    },
+    {
+      "slug": "glove-case",
+      "name": "Glove Case",
+      "specialLabel": "Gloves",
+      "releasedYear": 2016,
+      "activeDrop": false,
+      "openCost": 10.92,
+      "expectedValue": 2.9720133642857136,
+      "returnToPlayer": 0.27216239599686026,
+      "houseEdge": 0.7278376040031398,
+      "expectedLoss": 7.947986635714286,
+      "chanceOfProfit": 0.04100000000000005,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        24
+      ]
+    },
+    {
+      "slug": "operation-broken-fang-case",
+      "name": "Operation Broken Fang Case",
+      "specialLabel": "Broken Fang Gloves",
+      "releasedYear": 2020,
+      "activeDrop": false,
+      "openCost": 6.49,
+      "expectedValue": 1.7525739547619041,
+      "returnToPlayer": 0.2700422118277202,
+      "houseEdge": 0.7299577881722799,
+      "expectedLoss": 4.737426045238096,
+      "chanceOfProfit": 0.04100000000000005,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        24
+      ]
+    },
+    {
+      "slug": "cs20-case",
+      "name": "CS20 Case",
+      "specialLabel": "Classic Knife",
+      "releasedYear": 2019,
+      "activeDrop": false,
+      "openCost": 3.0200000000000005,
+      "expectedValue": 0.8144839619047619,
+      "returnToPlayer": 0.2696966761274046,
+      "houseEdge": 0.7303033238725953,
+      "expectedLoss": 2.2055160380952383,
+      "chanceOfProfit": 0.019666666666666652,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        13
+      ]
+    },
+    {
+      "slug": "danger-zone-case",
+      "name": "Danger Zone Case",
+      "specialLabel": "Navaja, Stiletto, Talon & Ursus knives",
+      "releasedYear": 2018,
+      "activeDrop": false,
+      "openCost": 3.1700000000000004,
+      "expectedValue": 0.8505542285714282,
+      "returnToPlayer": 0.2683136367733212,
+      "houseEdge": 0.7316863632266788,
+      "expectedLoss": 2.3194457714285717,
+      "chanceOfProfit": 0.019666666666666742,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        52
+      ]
+    },
+    {
+      "slug": "shattered-web-case",
+      "name": "Shattered Web Case",
+      "specialLabel": "Nomad, Skeleton, Survival & Paracord knives",
+      "releasedYear": 2019,
+      "activeDrop": false,
+      "openCost": 5.43,
+      "expectedValue": 1.4435023238095241,
+      "returnToPlayer": 0.2658383653424538,
+      "houseEdge": 0.7341616346575461,
+      "expectedLoss": 3.9864976761904756,
+      "chanceOfProfit": 0.04100000000000008,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        52
+      ]
+    },
+    {
+      "slug": "snakebite-case",
+      "name": "Snakebite Case",
+      "specialLabel": "Broken Fang Gloves",
+      "releasedYear": 2021,
+      "activeDrop": true,
+      "openCost": 2.8400000000000003,
+      "expectedValue": 0.7068072690476189,
+      "returnToPlayer": 0.24887579896042922,
+      "houseEdge": 0.7511242010395708,
+      "expectedLoss": 2.133192730952381,
+      "chanceOfProfit": 0.04096000000000005,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        24
+      ]
+    },
+    {
+      "slug": "fever-case",
+      "name": "Fever Case",
+      "specialLabel": "★ Rare special item",
+      "releasedYear": 2025,
+      "activeDrop": true,
+      "openCost": 3.06,
+      "expectedValue": 0.7203509857142858,
+      "returnToPlayer": 0.2354088188608777,
+      "houseEdge": 0.7645911811391223,
+      "expectedLoss": 2.339649014285714,
+      "chanceOfProfit": 0.04100000000000005,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        28
+      ]
+    },
+    {
+      "slug": "operation-riptide-case",
+      "name": "Operation Riptide Case",
+      "specialLabel": "★ Rare special item",
+      "releasedYear": 2021,
+      "activeDrop": false,
+      "openCost": 8.48,
+      "expectedValue": 1.9814146666666668,
+      "returnToPlayer": 0.2336573899371069,
+      "houseEdge": 0.7663426100628931,
+      "expectedLoss": 6.498585333333333,
+      "chanceOfProfit": 0.04099999999999997,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        30
+      ]
+    },
+    {
+      "slug": "operation-bravo-case",
+      "name": "Operation Bravo Case",
+      "specialLabel": "Classic knives",
+      "releasedYear": 2013,
+      "activeDrop": false,
+      "openCost": 44.24,
+      "expectedValue": 10.059566433333334,
+      "returnToPlayer": 0.22738622136829417,
+      "houseEdge": 0.7726137786317058,
+      "expectedLoss": 34.180433566666665,
+      "chanceOfProfit": 0.04071999999999991,
+      "tierCounts": [
+        6,
+        4,
+        3,
+        2,
+        65
+      ]
+    },
+    {
+      "slug": "gallery-case",
+      "name": "Gallery Case",
+      "specialLabel": "Kukri Knife",
+      "releasedYear": 2024,
+      "activeDrop": true,
+      "openCost": 3,
+      "expectedValue": 0.6454273714285715,
+      "returnToPlayer": 0.21514245714285715,
+      "houseEdge": 0.7848575428571428,
+      "expectedLoss": 2.3545726285714283,
+      "chanceOfProfit": 0.019666666666666652,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        13
+      ]
+    },
+    {
+      "slug": "esports-2013-case",
+      "name": "eSports 2013 Case",
+      "specialLabel": "★ Rare special item",
+      "releasedYear": 2013,
+      "activeDrop": false,
+      "openCost": 36.65,
+      "expectedValue": 7.470776933333334,
+      "returnToPlayer": 0.20384111687130516,
+      "houseEdge": 0.7961588831286949,
+      "expectedLoss": 29.179223066666665,
+      "chanceOfProfit": 0.024959999999999895,
+      "tierCounts": [
+        3,
+        3,
+        2,
+        1,
+        65
+      ]
+    },
+    {
+      "slug": "fracture-case",
+      "name": "Fracture Case",
+      "specialLabel": "Shattered Web knives",
+      "releasedYear": 2020,
+      "activeDrop": true,
+      "openCost": 2.8200000000000003,
+      "expectedValue": 0.5545115428571429,
+      "returnToPlayer": 0.19663529888551165,
+      "houseEdge": 0.8033647011144883,
+      "expectedLoss": 2.265488457142857,
+      "chanceOfProfit": 0.008999999999999985,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        52
+      ]
+    },
+    {
+      "slug": "clutch-case",
+      "name": "Clutch Case",
+      "specialLabel": "Gloves",
+      "releasedYear": 2018,
+      "activeDrop": false,
+      "openCost": 2.83,
+      "expectedValue": 0.5318011166666666,
+      "returnToPlayer": 0.18791558892815075,
+      "houseEdge": 0.8120844110718493,
+      "expectedLoss": 2.2981988833333333,
+      "chanceOfProfit": 0.009000000000000005,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        24
+      ]
+    },
+    {
+      "slug": "recoil-case",
+      "name": "Recoil Case",
+      "specialLabel": "★ Rare special item",
+      "releasedYear": 2022,
+      "activeDrop": true,
+      "openCost": 2.7600000000000002,
+      "expectedValue": 0.5019592880952382,
+      "returnToPlayer": 0.18186930728088338,
+      "houseEdge": 0.8181306927191166,
+      "expectedLoss": 2.2580407119047616,
+      "chanceOfProfit": 0.01966666666666663,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        24
+      ]
+    },
+    {
+      "slug": "kilowatt-case",
+      "name": "Kilowatt Case",
+      "specialLabel": "Kukri Knife",
+      "releasedYear": 2024,
+      "activeDrop": true,
+      "openCost": 2.6500000000000004,
+      "expectedValue": 0.4316655238095237,
+      "returnToPlayer": 0.1628926504941599,
+      "houseEdge": 0.8371073495058401,
+      "expectedLoss": 2.2183344761904764,
+      "chanceOfProfit": 0.019666666666666652,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        13
+      ]
+    },
+    {
+      "slug": "revolution-case",
+      "name": "Revolution Case",
+      "specialLabel": "★ Rare special item",
+      "releasedYear": 2023,
+      "activeDrop": true,
+      "openCost": 2.7,
+      "expectedValue": 0.4367468309523809,
+      "returnToPlayer": 0.16175808553791887,
+      "houseEdge": 0.8382419144620812,
+      "expectedLoss": 2.263253169047619,
+      "chanceOfProfit": 0.009000000000000005,
+      "tierCounts": [
+        7,
+        5,
+        3,
+        2,
+        24
+      ]
+    }
+  ]
+}
