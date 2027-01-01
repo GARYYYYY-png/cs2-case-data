@@ -1,0 +1,857 @@
+{
+  "month": "2026-12",
+  "firstDay": "2026-12-01",
+  "lastDay": "2026-12-28",
+  "daysRecorded": 26,
+  "caseCount": 42,
+  "avgRtpStart": 0.3295,
+  "avgRtpEnd": 0.3062,
+  "medianRtpEnd": 0.2869,
+  "typicalOpenStart": 4.62,
+  "typicalOpenEnd": 4.9,
+  "casesCheaper": 3,
+  "cases": [
+    {
+      "slug": "csgo-weapon-case-2",
+      "name": "CS:GO Weapon Case 2",
+      "activeDrop": false,
+      "openStart": 15.89,
+      "openEnd": 16.39,
+      "priceStart": 13.4,
+      "priceEnd": 13.9,
+      "evStart": 9.07,
+      "evEnd": 8.56,
+      "rtpStart": 0.570909,
+      "rtpEnd": 0.521967,
+      "rtpChangePts": -4.9,
+      "priceChangePct": 3.7
+    },
+    {
+      "slug": "esports-2013-winter-case",
+      "name": "eSports 2013 Winter Case",
+      "activeDrop": false,
+      "openStart": 10.48,
+      "openEnd": 11.33,
+      "priceStart": 7.99,
+      "priceEnd": 8.84,
+      "evStart": 5.89,
+      "evEnd": 5.64,
+      "rtpStart": 0.561564,
+      "rtpEnd": 0.497995,
+      "rtpChangePts": -6.4,
+      "priceChangePct": 10.6
+    },
+    {
+      "slug": "gamma-case",
+      "name": "Gamma Case",
+      "activeDrop": false,
+      "openStart": 4.44,
+      "openEnd": 4.74,
+      "priceStart": 1.95,
+      "priceEnd": 2.25,
+      "evStart": 1.86,
+      "evEnd": 1.96,
+      "rtpStart": 0.420006,
+      "rtpEnd": 0.413649,
+      "rtpChangePts": -0.6,
+      "priceChangePct": 15.4
+    },
+    {
+      "slug": "chroma-2-case",
+      "name": "Chroma 2 Case",
+      "activeDrop": false,
+      "openStart": 4.82,
+      "openEnd": 5.06,
+      "priceStart": 2.33,
+      "priceEnd": 2.57,
+      "evStart": 2.06,
+      "evEnd": 2.09,
+      "rtpStart": 0.427279,
+      "rtpEnd": 0.412491,
+      "rtpChangePts": -1.5,
+      "priceChangePct": 10.3
+    },
+    {
+      "slug": "chroma-3-case",
+      "name": "Chroma 3 Case",
+      "activeDrop": false,
+      "openStart": 4.62,
+      "openEnd": 4.9,
+      "priceStart": 2.13,
+      "priceEnd": 2.41,
+      "evStart": 1.95,
+      "evEnd": 2,
+      "rtpStart": 0.422538,
+      "rtpEnd": 0.407504,
+      "rtpChangePts": -1.5,
+      "priceChangePct": 13.1
+    },
+    {
+      "slug": "chroma-case",
+      "name": "Chroma Case",
+      "activeDrop": false,
+      "openStart": 5.54,
+      "openEnd": 5.84,
+      "priceStart": 3.05,
+      "priceEnd": 3.35,
+      "evStart": 2.3,
+      "evEnd": 2.35,
+      "rtpStart": 0.415474,
+      "rtpEnd": 0.402547,
+      "rtpChangePts": -1.3,
+      "priceChangePct": 9.8
+    },
+    {
+      "slug": "spectrum-case",
+      "name": "Spectrum Case",
+      "activeDrop": false,
+      "openStart": 4.7,
+      "openEnd": 5.1,
+      "priceStart": 2.21,
+      "priceEnd": 2.61,
+      "evStart": 1.8,
+      "evEnd": 1.94,
+      "rtpStart": 0.383767,
+      "rtpEnd": 0.380175,
+      "rtpChangePts": -0.4,
+      "priceChangePct": 18.1
+    },
+    {
+      "slug": "operation-vanguard-weapon-case",
+      "name": "Operation Vanguard Weapon Case",
+      "activeDrop": false,
+      "openStart": 5.48,
+      "openEnd": 6.07,
+      "priceStart": 2.99,
+      "priceEnd": 3.58,
+      "evStart": 2.35,
+      "evEnd": 2.29,
+      "rtpStart": 0.428916,
+      "rtpEnd": 0.377721,
+      "rtpChangePts": -5.1,
+      "priceChangePct": 19.7
+    },
+    {
+      "slug": "gamma-2-case",
+      "name": "Gamma 2 Case",
+      "activeDrop": false,
+      "openStart": 4.34,
+      "openEnd": 4.75,
+      "priceStart": 1.85,
+      "priceEnd": 2.26,
+      "evStart": 1.77,
+      "evEnd": 1.79,
+      "rtpStart": 0.407409,
+      "rtpEnd": 0.377446,
+      "rtpChangePts": -3,
+      "priceChangePct": 22.2
+    },
+    {
+      "slug": "operation-phoenix-weapon-case",
+      "name": "Operation Phoenix Weapon Case",
+      "activeDrop": false,
+      "openStart": 4.85,
+      "openEnd": 5.17,
+      "priceStart": 2.36,
+      "priceEnd": 2.68,
+      "evStart": 1.91,
+      "evEnd": 1.92,
+      "rtpStart": 0.394561,
+      "rtpEnd": 0.371002,
+      "rtpChangePts": -2.4,
+      "priceChangePct": 13.6
+    },
+    {
+      "slug": "operation-breakout-weapon-case",
+      "name": "Operation Breakout Weapon Case",
+      "activeDrop": false,
+      "openStart": 7.62,
+      "openEnd": 8.84,
+      "priceStart": 5.13,
+      "priceEnd": 6.35,
+      "evStart": 3.16,
+      "evEnd": 3.26,
+      "rtpStart": 0.414331,
+      "rtpEnd": 0.368492,
+      "rtpChangePts": -4.6,
+      "priceChangePct": 23.8
+    },
+    {
+      "slug": "winter-offensive-weapon-case",
+      "name": "Winter Offensive Weapon Case",
+      "activeDrop": false,
+      "openStart": 10.04,
+      "openEnd": 9.9,
+      "priceStart": 7.55,
+      "priceEnd": 7.41,
+      "evStart": 3.42,
+      "evEnd": 3.62,
+      "rtpStart": 0.340838,
+      "rtpEnd": 0.365487,
+      "rtpChangePts": 2.5,
+      "priceChangePct": -1.9
+    },
+    {
+      "slug": "revolver-case",
+      "name": "Revolver Case",
+      "activeDrop": false,
+      "openStart": 4.12,
+      "openEnd": 4.38,
+      "priceStart": 1.63,
+      "priceEnd": 1.89,
+      "evStart": 1.65,
+      "evEnd": 1.59,
+      "rtpStart": 0.400234,
+      "rtpEnd": 0.363017,
+      "rtpChangePts": -3.7,
+      "priceChangePct": 16
+    },
+    {
+      "slug": "spectrum-2-case",
+      "name": "Spectrum 2 Case",
+      "activeDrop": false,
+      "openStart": 4.13,
+      "openEnd": 4.63,
+      "priceStart": 1.64,
+      "priceEnd": 2.14,
+      "evStart": 1.58,
+      "evEnd": 1.63,
+      "rtpStart": 0.382535,
+      "rtpEnd": 0.352133,
+      "rtpChangePts": -3,
+      "priceChangePct": 30.5
+    },
+    {
+      "slug": "csgo-weapon-case-3",
+      "name": "CS:GO Weapon Case 3",
+      "activeDrop": false,
+      "openStart": 11.31,
+      "openEnd": 12.37,
+      "priceStart": 8.82,
+      "priceEnd": 9.88,
+      "evStart": 4.91,
+      "evEnd": 4.33,
+      "rtpStart": 0.434242,
+      "rtpEnd": 0.35041,
+      "rtpChangePts": -8.4,
+      "priceChangePct": 12
+    },
+    {
+      "slug": "prisma-case",
+      "name": "Prisma Case",
+      "activeDrop": false,
+      "openStart": 3.12,
+      "openEnd": 3.4,
+      "priceStart": 0.63,
+      "priceEnd": 0.91,
+      "evStart": 1.18,
+      "evEnd": 1.18,
+      "rtpStart": 0.377109,
+      "rtpEnd": 0.347773,
+      "rtpChangePts": -2.9,
+      "priceChangePct": 44.4
+    },
+    {
+      "slug": "prisma-2-case",
+      "name": "Prisma 2 Case",
+      "activeDrop": false,
+      "openStart": 3.11,
+      "openEnd": 3.27,
+      "priceStart": 0.62,
+      "priceEnd": 0.78,
+      "evStart": 1.07,
+      "evEnd": 1.1,
+      "rtpStart": 0.343476,
+      "rtpEnd": 0.337371,
+      "rtpChangePts": -0.6,
+      "priceChangePct": 25.8
+    },
+    {
+      "slug": "dreams-and-nightmares-case",
+      "name": "Dreams & Nightmares Case",
+      "activeDrop": true,
+      "openStart": 3.08,
+      "openEnd": 3.29,
+      "priceStart": 0.59,
+      "priceEnd": 0.8,
+      "evStart": 0.88,
+      "evEnd": 1.01,
+      "rtpStart": 0.285187,
+      "rtpEnd": 0.3085,
+      "rtpChangePts": 2.3,
+      "priceChangePct": 35.6
+    },
+    {
+      "slug": "esports-2014-summer-case",
+      "name": "eSports 2014 Summer Case",
+      "activeDrop": false,
+      "openStart": 9.72,
+      "openEnd": 12.24,
+      "priceStart": 7.23,
+      "priceEnd": 9.75,
+      "evStart": 3.81,
+      "evEnd": 3.77,
+      "rtpStart": 0.391821,
+      "rtpEnd": 0.3077,
+      "rtpChangePts": -8.4,
+      "priceChangePct": 34.9
+    },
+    {
+      "slug": "operation-hydra-case",
+      "name": "Operation Hydra Case",
+      "activeDrop": false,
+      "openStart": 21.13,
+      "openEnd": 25.58,
+      "priceStart": 18.64,
+      "priceEnd": 23.09,
+      "evStart": 7.59,
+      "evEnd": 7.73,
+      "rtpStart": 0.359177,
+      "rtpEnd": 0.302031,
+      "rtpChangePts": -5.7,
+      "priceChangePct": 23.9
+    },
+    {
+      "slug": "operation-wildfire-case",
+      "name": "Operation Wildfire Case",
+      "activeDrop": false,
+      "openStart": 4.3,
+      "openEnd": 4.64,
+      "priceStart": 1.81,
+      "priceEnd": 2.15,
+      "evStart": 1.36,
+      "evEnd": 1.33,
+      "rtpStart": 0.316101,
+      "rtpEnd": 0.286929,
+      "rtpChangePts": -2.9,
+      "priceChangePct": 18.8
+    },
+    {
+      "slug": "horizon-case",
+      "name": "Horizon Case",
+      "activeDrop": false,
+      "openStart": 3.39,
+      "openEnd": 3.55,
+      "priceStart": 0.9,
+      "priceEnd": 1.06,
+      "evStart": 1.05,
+      "evEnd": 1.02,
+      "rtpStart": 0.309582,
+      "rtpEnd": 0.286441,
+      "rtpChangePts": -2.3,
+      "priceChangePct": 17.8
+    },
+    {
+      "slug": "falchion-case",
+      "name": "Falchion Case",
+      "activeDrop": false,
+      "openStart": 3.47,
+      "openEnd": 3.58,
+      "priceStart": 0.98,
+      "priceEnd": 1.09,
+      "evStart": 1.04,
+      "evEnd": 1.02,
+      "rtpStart": 0.299255,
+      "rtpEnd": 0.283593,
+      "rtpChangePts": -1.6,
+      "priceChangePct": 11.2
+    },
+    {
+      "slug": "huntsman-weapon-case",
+      "name": "Huntsman Weapon Case",
+      "activeDrop": false,
+      "openStart": 8.66,
+      "openEnd": 8.68,
+      "priceStart": 6.17,
+      "priceEnd": 6.19,
+      "evStart": 2.52,
+      "evEnd": 2.4,
+      "rtpStart": 0.291124,
+      "rtpEnd": 0.277021,
+      "rtpChangePts": -1.4,
+      "priceChangePct": 0.3
+    },
+    {
+      "slug": "csgo-weapon-case",
+      "name": "CS:GO Weapon Case",
+      "activeDrop": false,
+      "openStart": 77.21,
+      "openEnd": 90.84,
+      "priceStart": 74.72,
+      "priceEnd": 88.35,
+      "evStart": 22.79,
+      "evEnd": 24.86,
+      "rtpStart": 0.295224,
+      "rtpEnd": 0.273707,
+      "rtpChangePts": -2.2,
+      "priceChangePct": 18.2
+    },
+    {
+      "slug": "operation-broken-fang-case",
+      "name": "Operation Broken Fang Case",
+      "activeDrop": false,
+      "openStart": 5.89,
+      "openEnd": 6.66,
+      "priceStart": 3.4,
+      "priceEnd": 4.17,
+      "evStart": 1.81,
+      "evEnd": 1.82,
+      "rtpStart": 0.307344,
+      "rtpEnd": 0.273059,
+      "rtpChangePts": -3.4,
+      "priceChangePct": 22.6
+    },
+    {
+      "slug": "cs20-case",
+      "name": "CS20 Case",
+      "activeDrop": false,
+      "openStart": 2.97,
+      "openEnd": 3.11,
+      "priceStart": 0.48,
+      "priceEnd": 0.62,
+      "evStart": 0.8,
+      "evEnd": 0.84,
+      "rtpStart": 0.268967,
+      "rtpEnd": 0.269885,
+      "rtpChangePts": 0.1,
+      "priceChangePct": 29.2
+    },
+    {
+      "slug": "danger-zone-case",
+      "name": "Danger Zone Case",
+      "activeDrop": false,
+      "openStart": 3.07,
+      "openEnd": 3.32,
+      "priceStart": 0.58,
+      "priceEnd": 0.83,
+      "evStart": 0.88,
+      "evEnd": 0.89,
+      "rtpStart": 0.287792,
+      "rtpEnd": 0.267267,
+      "rtpChangePts": -2.1,
+      "priceChangePct": 43.1
+    },
+    {
+      "slug": "shadow-case",
+      "name": "Shadow Case",
+      "activeDrop": false,
+      "openStart": 3.46,
+      "openEnd": 3.72,
+      "priceStart": 0.97,
+      "priceEnd": 1.23,
+      "evStart": 1.02,
+      "evEnd": 0.98,
+      "rtpStart": 0.294422,
+      "rtpEnd": 0.264392,
+      "rtpChangePts": -3,
+      "priceChangePct": 26.8
+    },
+    {
+      "slug": "snakebite-case",
+      "name": "Snakebite Case",
+      "activeDrop": true,
+      "openStart": 2.84,
+      "openEnd": 2.82,
+      "priceStart": 0.35,
+      "priceEnd": 0.33,
+      "evStart": 0.71,
+      "evEnd": 0.74,
+      "rtpStart": 0.249344,
+      "rtpEnd": 0.261472,
+      "rtpChangePts": 1.2,
+      "priceChangePct": -5.7
+    },
+    {
+      "slug": "shattered-web-case",
+      "name": "Shattered Web Case",
+      "activeDrop": false,
+      "openStart": 5.17,
+      "openEnd": 5.7,
+      "priceStart": 2.68,
+      "priceEnd": 3.21,
+      "evStart": 1.52,
+      "evEnd": 1.47,
+      "rtpStart": 0.294833,
+      "rtpEnd": 0.257812,
+      "rtpChangePts": -3.7,
+      "priceChangePct": 19.8
+    },
+    {
+      "slug": "glove-case",
+      "name": "Glove Case",
+      "activeDrop": false,
+      "openStart": 9.34,
+      "openEnd": 11.47,
+      "priceStart": 6.85,
+      "priceEnd": 8.98,
+      "evStart": 3.01,
+      "evEnd": 2.89,
+      "rtpStart": 0.322203,
+      "rtpEnd": 0.251654,
+      "rtpChangePts": -7.1,
+      "priceChangePct": 31.1
+    },
+    {
+      "slug": "fever-case",
+      "name": "Fever Case",
+      "activeDrop": true,
+      "openStart": 2.88,
+      "openEnd": 3.07,
+      "priceStart": 0.39,
+      "priceEnd": 0.58,
+      "evStart": 0.71,
+      "evEnd": 0.77,
+      "rtpStart": 0.247519,
+      "rtpEnd": 0.249275,
+      "rtpChangePts": 0.2,
+      "priceChangePct": 48.7
+    },
+    {
+      "slug": "operation-riptide-case",
+      "name": "Operation Riptide Case",
+      "activeDrop": false,
+      "openStart": 6.99,
+      "openEnd": 8.9,
+      "priceStart": 4.5,
+      "priceEnd": 6.41,
+      "evStart": 2.14,
+      "evEnd": 2.03,
+      "rtpStart": 0.305777,
+      "rtpEnd": 0.227541,
+      "rtpChangePts": -7.8,
+      "priceChangePct": 42.4
+    },
+    {
+      "slug": "operation-bravo-case",
+      "name": "Operation Bravo Case",
+      "activeDrop": false,
+      "openStart": 47.33,
+      "openEnd": 47.39,
+      "priceStart": 44.84,
+      "priceEnd": 44.9,
+      "evStart": 10.82,
+      "evEnd": 10.19,
+      "rtpStart": 0.228599,
+      "rtpEnd": 0.214965,
+      "rtpChangePts": -1.4,
+      "priceChangePct": 0.1
+    },
+    {
+      "slug": "gallery-case",
+      "name": "Gallery Case",
+      "activeDrop": true,
+      "openStart": 2.95,
+      "openEnd": 3.04,
+      "priceStart": 0.46,
+      "priceEnd": 0.55,
+      "evStart": 0.69,
+      "evEnd": 0.65,
+      "rtpStart": 0.232891,
+      "rtpEnd": 0.213757,
+      "rtpChangePts": -1.9,
+      "priceChangePct": 19.6
+    },
+    {
+      "slug": "esports-2013-case",
+      "name": "eSports 2013 Case",
+      "activeDrop": false,
+      "openStart": 39.15,
+      "openEnd": 36.64,
+      "priceStart": 36.66,
+      "priceEnd": 34.15,
+      "evStart": 7.72,
+      "evEnd": 7.42,
+      "rtpStart": 0.197078,
+      "rtpEnd": 0.202642,
+      "rtpChangePts": 0.6,
+      "priceChangePct": -6.8
+    },
+    {
+      "slug": "clutch-case",
+      "name": "Clutch Case",
+      "activeDrop": false,
+      "openStart": 2.77,
+      "openEnd": 2.83,
+      "priceStart": 0.28,
+      "priceEnd": 0.34,
+      "evStart": 0.56,
+      "evEnd": 0.57,
+      "rtpStart": 0.200799,
+      "rtpEnd": 0.202489,
+      "rtpChangePts": 0.2,
+      "priceChangePct": 21.4
+    },
+    {
+      "slug": "fracture-case",
+      "name": "Fracture Case",
+      "activeDrop": true,
+      "openStart": 2.75,
+      "openEnd": 2.84,
+      "priceStart": 0.26,
+      "priceEnd": 0.35,
+      "evStart": 0.56,
+      "evEnd": 0.56,
+      "rtpStart": 0.20338,
+      "rtpEnd": 0.198253,
+      "rtpChangePts": -0.5,
+      "priceChangePct": 34.6
+    },
+    {
+      "slug": "recoil-case",
+      "name": "Recoil Case",
+      "activeDrop": true,
+      "openStart": 2.69,
+      "openEnd": 2.75,
+      "priceStart": 0.2,
+      "priceEnd": 0.26,
+      "evStart": 0.52,
+      "evEnd": 0.54,
+      "rtpStart": 0.194417,
+      "rtpEnd": 0.195689,
+      "rtpChangePts": 0.1,
+      "priceChangePct": 30
+    },
+    {
+      "slug": "revolution-case",
+      "name": "Revolution Case",
+      "activeDrop": true,
+      "openStart": 2.62,
+      "openEnd": 2.67,
+      "priceStart": 0.13,
+      "priceEnd": 0.18,
+      "evStart": 0.43,
+      "evEnd": 0.46,
+      "rtpStart": 0.163278,
+      "rtpEnd": 0.173644,
+      "rtpChangePts": 1,
+      "priceChangePct": 38.5
+    },
+    {
+      "slug": "kilowatt-case",
+      "name": "Kilowatt Case",
+      "activeDrop": true,
+      "openStart": 2.56,
+      "openEnd": 2.64,
+      "priceStart": 0.07,
+      "priceEnd": 0.15,
+      "evStart": 0.43,
+      "evEnd": 0.43,
+      "rtpStart": 0.169322,
+      "rtpEnd": 0.164434,
+      "rtpChangePts": -0.5,
+      "priceChangePct": 114.3
+    }
+  ],
+  "dailyAvgRtp": [
+    {
+      "d": "2026-12-01",
+      "v": 0.3295
+    },
+    {
+      "d": "2026-12-02",
+      "v": 0.3281
+    },
+    {
+      "d": "2026-12-04",
+      "v": 0.3232
+    },
+    {
+      "d": "2026-12-05",
+      "v": 0.3232
+    },
+    {
+      "d": "2026-12-06",
+      "v": 0.3218
+    },
+    {
+      "d": "2026-12-07",
+      "v": 0.3204
+    },
+    {
+      "d": "2026-12-08",
+      "v": 0.3198
+    },
+    {
+      "d": "2026-12-09",
+      "v": 0.318
+    },
+    {
+      "d": "2026-12-10",
+      "v": 0.3182
+    },
+    {
+      "d": "2026-12-11",
+      "v": 0.3161
+    },
+    {
+      "d": "2026-12-12",
+      "v": 0.3162
+    },
+    {
+      "d": "2026-12-13",
+      "v": 0.3155
+    },
+    {
+      "d": "2026-12-14",
+      "v": 0.314
+    },
+    {
+      "d": "2026-12-15",
+      "v": 0.3108
+    },
+    {
+      "d": "2026-12-16",
+      "v": 0.3102
+    },
+    {
+      "d": "2026-12-17",
+      "v": 0.3081
+    },
+    {
+      "d": "2026-12-18",
+      "v": 0.3073
+    },
+    {
+      "d": "2026-12-19",
+      "v": 0.3064
+    },
+    {
+      "d": "2026-12-20",
+      "v": 0.3065
+    },
+    {
+      "d": "2026-12-21",
+      "v": 0.3055
+    },
+    {
+      "d": "2026-12-22",
+      "v": 0.306
+    },
+    {
+      "d": "2026-12-23",
+      "v": 0.3066
+    },
+    {
+      "d": "2026-12-24",
+      "v": 0.3068
+    },
+    {
+      "d": "2026-12-25",
+      "v": 0.3075
+    },
+    {
+      "d": "2026-12-26",
+      "v": 0.3055
+    },
+    {
+      "d": "2026-12-28",
+      "v": 0.3062
+    }
+  ],
+  "index": {
+    "start": 84.83,
+    "end": 83.85,
+    "changePct": -1.2,
+    "low": {
+      "d": "2026-12-15",
+      "v": 81.47
+    },
+    "high": {
+      "d": "2026-12-01",
+      "v": 84.83
+    }
+  },
+  "skins": {
+    "tracked": 1799,
+    "up": 755,
+    "down": 1029,
+    "risers": [
+      {
+        "slug": "souvenir-aug-sand-storm",
+        "name": "Souvenir AUG | Sand Storm",
+        "img": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwi5Hf-jFk7uepV7dsLvSsHXOf0-NJvOhuRz39kxtzt2jcyNqsdy2TawElApolF7Zf50bsl9fvZuq05waMi44XyX3-2zQJsHjlDs_LaQ",
+        "start": 6.79,
+        "end": 12.28,
+        "changePct": 80.9
+      },
+      {
+        "slug": "charm-hot-wurst",
+        "name": "Charm | Hot Wurst",
+        "img": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGI6zwki4Uf_a0IWsPGiE7Fhy-I764RbsQiL8l4Xz9Cxc4_ugY5t6NeKAGimTlu8g4uI9Sn23wUp26j_TmYyoJ32ea1MjXpEkRbEKsBa4x4eyNb62-UWA3LccNK7k",
+        "start": 6.46,
+        "end": 10.69,
+        "changePct": 65.5
+      },
+      {
+        "slug": "sticker-natus-vincere-holo-krakow-2017",
+        "name": "Sticker | Natus Vincere (Holo) | Krakow 2017",
+        "img": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjMGzNHCY8gQlpdC75FjxSCL5kZrvsyRd7qWsO_dpJajDDzSWxL1y5LVvTnDgkxwisDiDytusJHOSPVMmDpNuBbldSbkLn2o",
+        "start": 14.62,
+        "end": 24.05,
+        "changePct": 64.5
+      },
+      {
+        "slug": "m4a1-s-hot-rod",
+        "name": "M4A1-S | Hot Rod",
+        "img": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwjFS4_ega6F_H_GdMXWVxdF75OA4XBa_nBovp3PXyt2uJ32QaQciDZUhReUM5hLskdy2Pu_n4wLe2doXm3j-2i5A7X5i_a9cBuWkb97d",
+        "start": 918.08,
+        "end": 1396.36,
+        "changePct": 52.1
+      },
+      {
+        "slug": "sticker-vox-eminor-holo-katowice-2014",
+        "name": "Sticker | Vox Eminor (Holo) | Katowice 2014",
+        "img": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjM-sJnCW8Vli_YTxuAm2FVLnkY7l8CtV4OCRYKthL76WWWXIxewvs-c5SirkwE9_4TzTz9j4JCieZgMhCZEhE7IOuxm_k9S0Kaq8sAIJzkJO",
+        "start": 24027.99,
+        "end": 35286.65,
+        "changePct": 46.9
+      }
+    ],
+    "fallers": [
+      {
+        "slug": "sticker-faze-clan-holo-copenhagen-2024",
+        "name": "Sticker | FaZe Clan (Holo) | Copenhagen 2024",
+        "img": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjMmxPSnHtwI68obu72bvThH-0MS3pXMKvvaoPvU5cKDEDz7Dme8h5OI8Snrqwxh142XUmdypcXqQbwM-SswnEvHONYg",
+        "start": 7.22,
+        "end": 3.68,
+        "changePct": -49
+      },
+      {
+        "slug": "sticker-ibuypower-holo-cologne-2014",
+        "name": "Sticker | iBUYPOWER (Holo) | Cologne 2014",
+        "img": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjMmuOXSQ61MnpNagpVDlVAThkYHl7x1T4P6hJqU0dqfKWWHCmbZz5Lc4Hyrjwk0j4zuGn9moJCnGbwYjWcRwFu5Y5hWm0oqwCnjbiRQ",
+        "start": 257.92,
+        "end": 163.91,
+        "changePct": -36.4
+      },
+      {
+        "slug": "sticker-eleague-foil-boston-2018",
+        "name": "Sticker | ELEAGUE (Foil) | Boston 2018",
+        "img": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjMiuJm-Y6wQlpd-771XiQBrkm6nm8itXoab5PKZrdPTCWzWUkOxys7BsHn2xkUR_4T_Swo38dSiWa1AoW8RyR-YU8k7v_P6Xwng",
+        "start": 12.72,
+        "end": 8.22,
+        "changePct": -35.4
+      },
+      {
+        "slug": "sticker-natus-vincere-gold-stockholm-2021",
+        "name": "Sticker | Natus Vincere (Gold) | Stockholm 2021",
+        "img": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjNm1Onic7QQlpta75FjxSCL2kZrksyNZuKL2O_U7JaGVWD6WxL51s7JsHCjqk09-tm7QyYv9JC3BZlRyXsduBbldbnpwsSk",
+        "start": 11.94,
+        "end": 7.73,
+        "changePct": -35.3
+      },
+      {
+        "slug": "sticker-titan-holo-cologne-2014",
+        "name": "Sticker | Titan (Holo) | Cologne 2014",
+        "img": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjMmuOXSQ61MnpNagpU3uVRz_oZ7v8S0VuqX3PvE_eKKXXGaSxLgn5rhvFnC1lEsk4m7Tz4v9dXnEbFB2DMR3TflK7Ecql-bHIw",
+        "start": 156.89,
+        "end": 101.8,
+        "changePct": -35.1
+      }
+    ]
+  },
+  "previous": {
+    "month": "2026-11",
+    "avgRtpEnd": 0.329072
+  }
+}
